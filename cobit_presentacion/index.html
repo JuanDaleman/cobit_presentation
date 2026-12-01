@@ -1,0 +1,543 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BAI07 · Aceptación y transición de los cambios de TI</title>
+  <meta name="description" content="Objetivo BAI07 de COBIT 2019, caso de aplicación y comparación con ITIL 4.">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@5.2.1/dist/reset.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@5.2.1/dist/reveal.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@5.2.1/dist/theme/white.css">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<noscript>Activa JavaScript para navegar por esta presentación.</noscript>
+<main class="reveal" aria-label="BAI07 · Aceptación y transición de los cambios de TI">
+<div class="slides">
+<section aria-labelledby="titulo-p1" id="p1" class="cover">
+<h1 id="titulo-p1">Objetivos COBIT 2019</h1>
+<p>BAI06 · BAI07 · BAI10 · EDM05</p>
+
+<p class="author">Diego Fernando Mellizo Pedraza</p>
+<p class="author">Juan Camilo D'Aleman Rodriguez</p>
+<p class="author">Manuel Eduardo Diaz Sabogal</p>
+
+<p class="source">Arquitectura de infraestructura y gobierno de TICS</p>
+<p class="source">Universidad Nacional de Colombia</p>
+<img class="brand-logo" alt="Universidad Nacional de Colombia" src="assets/logo_universidad_nacional_blanco_negro.png">
+</section>
+
+<section aria-labelledby="titulo-p2" id="p2">
+<h2 id="titulo-p2">BAI06 — Gestionar los cambios de TI</h2>
+<p class="slide-subtitle">De un cambio autorizado a una solución operativa</p>
+<div class="flow intro-flow">
+<div class="flow-node">Preparar</div>
+<span class="flow-arrow">→</span>
+<div class="flow-node">Aceptar</div>
+<span class="flow-arrow">→</span>
+<div class="flow-node">Estabilizar</div>
+</div>
+<div class="split">
+<div>
+<h3>Descripción</h3>
+<p>Negocio y TI planifican la transición, convierten sistemas y datos, prueban la solución y formalizan su aceptación. Después la llevan a producción y revisan los resultados.</p>
+</div>
+<div>
+<h3>Propósito</h3>
+<p>Implementar la solución de forma segura y comprobar que entrega los resultados acordados con quienes la utilizarán.</p>
+</div>
+</div>
+<p class="source">ISACA · COBIT 2019 · pp. 197, 202–203</p>
+</section>
+
+<section aria-labelledby="titulo-p3" id="p3">
+<h2 id="titulo-p3">¿Qué metas respalda BAI07?</h2>
+<div class="split">
+<div>
+<h3>EG01 · Portafolio competitivo</h3>
+<p>La empresa busca productos y servicios que compitan en el mercado y satisfagan al cliente.</p>
+</div>
+<div>
+<h3>AG06 · Agilidad de I&T</h3>
+<p>Información y tecnología deben convertir los requisitos del negocio en soluciones operativas con oportunidad.</p>
+</div>
+</div>
+<p class="callout">Un servicio nuevo empieza a aportar valor cuando el usuario puede utilizarlo en condiciones acordadas.</p>
+<p class="source">ISACA · COBIT 2019 · pp. 197</p>
+</section>
+
+<section aria-labelledby="titulo-p4" id="p4">
+<h2 id="titulo-p4">Cómo se miden EG01 y AG06</h2>
+<table>
+<thead>
+<tr>
+<th>EG01 · Productos y servicios</th>
+<th>AG06 · Capacidad de respuesta de I&T</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>% que alcanza objetivos de ingresos o cuota de mercado</td>
+<td>Satisfacción de los ejecutivos con la respuesta a requisitos nuevos</td>
+</tr>
+<tr>
+<td>% que alcanza objetivos de satisfacción del cliente</td>
+<td>Tiempo medio de salida al mercado de servicios y aplicaciones nuevos de I&T</td>
+</tr>
+<tr>
+<td>% que aporta ventaja competitiva</td>
+<td>Tiempo medio desde un objetivo estratégico de I&T hasta una iniciativa aprobada</td>
+</tr>
+<tr>
+<td>Tiempo de salida al mercado de nuevos productos y servicios</td>
+<td>Cantidad de procesos críticos con infraestructura y aplicaciones actualizadas</td>
+</tr>
+</tbody>
+</table>
+<p class="source">ISACA · COBIT 2019 · pp. 197</p>
+</section>
+
+<section aria-labelledby="titulo-p5" id="p5">
+<h2 id="titulo-p5">Preparar la implementación y la conversión</h2>
+<div class="split">
+<div>
+<h3>01 · Plan de implementación</h3>
+<p>Acordar secuencia, recursos, formación, comunicación, continuidad y vuelta atrás. Obtener aprobación.</p>
+</div>
+<div>
+<h3>02 · Conversión</h3>
+<p>Ensayar la migración, respaldar, convertir y conciliar los datos. Documentar errores y recuperación.</p>
+</div>
+</div>
+<table>
+<thead>
+<tr>
+<th>Práctica</th>
+<th>Métricas modelo</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>01</td>
+<td>Quiénes aprueban el plan y a qué grupos pertenecen. Número de planes completos.</td>
+</tr>
+<tr>
+<td>02</td>
+<td>% de conversión correcta y % de ajustes necesarios ya realizados en los procedimientos.</td>
+</tr>
+</tbody>
+</table>
+<p class="source">ISACA · COBIT 2019 · pp. 197–198</p>
+</section>
+
+<section aria-labelledby="titulo-p6" id="p6">
+<h2 id="titulo-p6">Diseñar pruebas que representen la operación</h2>
+<div class="split">
+<div>
+<h3>03 · Plan de aceptación</h3>
+<p>Acordar con negocio las fases, recursos y criterios de entrada, éxito y salida de las pruebas.</p>
+</div>
+<div>
+<h3>04 · Entorno de pruebas</h3>
+<p>Reproducir cargas, roles y controles futuros. Aislar los sistemas y proteger los datos sensibles.</p>
+</div>
+</div>
+<table>
+<thead>
+<tr>
+<th>Práctica</th>
+<th>Métricas modelo</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>03</td>
+<td>% de interesados satisfechos con la cobertura del proceso y número de planes con fases y escenarios adecuados.</td>
+</tr>
+<tr>
+<td>04</td>
+<td>Grado de semejanza con la operación futura y grado de representatividad de los datos de prueba sanitizados.</td>
+</tr>
+</tbody>
+</table>
+<p class="source">ISACA · COBIT 2019 · pp. 198–199</p>
+</section>
+
+<section aria-labelledby="titulo-p7" id="p7">
+<h2 id="titulo-p7">Aceptar la solución y pasarla a producción</h2>
+<div class="split">
+<div>
+<h3>05 · Pruebas de aceptación</h3>
+<p>Un equipo independiente prueba contra criterios acordados. Negocio y TI formalizan la aceptación.</p>
+</div>
+<div>
+<h3>06 · Paso a producción</h3>
+<p>Transferir componentes, documentación y soporte. Controlar versiones, distribución y reversión.</p>
+</div>
+</div>
+<table>
+<thead>
+<tr>
+<th>Práctica</th>
+<th>Métricas modelo</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>05</td>
+<td>Número de brechas frente a los criterios y número de pruebas de aceptación satisfactorias.</td>
+</tr>
+<tr>
+<td>06</td>
+<td>Número y % de versiones que incumplen la fecha de preparación. % de satisfacción con la solución implantada.</td>
+</tr>
+</tbody>
+</table>
+<p class="source">ISACA · COBIT 2019 · pp. 200</p>
+</section>
+
+<section aria-labelledby="titulo-p8" id="p8">
+<h2 id="titulo-p8">Estabilizar el servicio y revisar el resultado</h2>
+<div class="split">
+<div>
+<h3>07 · Soporte temprano</h3>
+<p>Reforzar atención y capacidad técnica durante el periodo acordado hasta estabilizar el servicio.</p>
+</div>
+<div>
+<h3>08 · Revisión posterior</h3>
+<p>Contrastar resultados reales y previstos. Identificar causas, lecciones y acciones correctivas con responsables.</p>
+</div>
+</div>
+<table>
+<thead>
+<tr>
+<th>Práctica</th>
+<th>Métricas modelo</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>07</td>
+<td>Cantidad de recursos de sistemas adicionales y cantidad de personas adicionales asignadas al soporte.</td>
+</tr>
+<tr>
+<td>08</td>
+<td>Número y % de análisis de causa raíz completados, número o % de liberaciones que tardan en estabilizarse y % que causa indisponibilidad.</td>
+</tr>
+</tbody>
+</table>
+<p class="source">ISACA · COBIT 2019 · pp. 201</p>
+</section>
+
+<section aria-labelledby="titulo-p9" id="p9">
+<h2 id="titulo-p9">¿Quién responde por cada práctica?</h2>
+<table>
+<thead>
+<tr>
+<th>BAI07</th>
+<th>TI</th>
+<th>Neg.</th>
+<th>Datos</th>
+<th>Des.</th>
+<th>Ops.</th>
+<th>Serv.</th>
+<th>Seg.</th>
+<th>Cont.</th>
+<th>Priv.</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>.01</td>
+<td>A</td>
+<td>R</td>
+<td>·</td>
+<td>R</td>
+<td>·</td>
+<td>R</td>
+<td>R</td>
+<td>R</td>
+<td>·</td>
+</tr>
+<tr>
+<td>.02</td>
+<td>A</td>
+<td>R</td>
+<td>R</td>
+<td>R</td>
+<td>·</td>
+<td>R</td>
+<td>R</td>
+<td>R</td>
+<td>·</td>
+</tr>
+<tr>
+<td>.03</td>
+<td>A</td>
+<td>R</td>
+<td>·</td>
+<td>R</td>
+<td>R</td>
+<td>·</td>
+<td>R</td>
+<td>R</td>
+<td>R</td>
+</tr>
+<tr>
+<td>.04</td>
+<td>A</td>
+<td>R</td>
+<td>·</td>
+<td>R</td>
+<td>R</td>
+<td>·</td>
+<td>R</td>
+<td>R</td>
+<td>·</td>
+</tr>
+<tr>
+<td>.05</td>
+<td>A</td>
+<td>R</td>
+<td>·</td>
+<td>R</td>
+<td>R</td>
+<td>·</td>
+<td>R</td>
+<td>R</td>
+<td>R</td>
+</tr>
+<tr>
+<td>.06</td>
+<td>A</td>
+<td>R</td>
+<td>·</td>
+<td>R</td>
+<td>R</td>
+<td>R</td>
+<td>·</td>
+<td>R</td>
+<td>·</td>
+</tr>
+<tr>
+<td>.07 / .08</td>
+<td>A</td>
+<td>R</td>
+<td>·</td>
+<td>R</td>
+<td>R</td>
+<td>R</td>
+<td>·</td>
+<td>·</td>
+<td>·</td>
+</tr>
+</tbody>
+</table>
+<p class="caption">TI: director de TI · Neg.: dueños del proceso de negocio · Datos: gestión de datos · Des.: desarrollo · Ops.: operaciones de TI · Serv.: servicios · Seg.: seguridad de la información · Cont.: continuidad del negocio · Priv.: privacidad.</p>
+<p class="source">ISACA · COBIT 2019 · pp. 202</p>
+</section>
+
+<section aria-labelledby="titulo-p10" id="p10">
+<h2 id="titulo-p10">Información para preparar y probar</h2>
+<table>
+<thead>
+<tr>
+<th>Práctica</th>
+<th>Entradas publicadas</th>
+<th>Salidas y destinatarios</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>01</td>
+<td>BAI01.07 y BAI11.05: planes de calidad. BAI06.01: solicitudes aprobadas, plan y calendario.</td>
+<td>Plan aprobado y procedimientos de retorno y recuperación → uso interno.</td>
+</tr>
+<tr>
+<td>02</td>
+<td>—</td>
+<td>Plan de migración → DSS06.02.</td>
+</tr>
+<tr>
+<td>03</td>
+<td>BAI01.07 y BAI11.05: requisitos de verificación independiente. BAI03.07 y .08: planes, procedimientos, registros y resultados de pruebas.</td>
+<td>Plan de aceptación aprobado → BAI01.04 y BAI11.04.</td>
+</tr>
+<tr>
+<td>04</td>
+<td>—</td>
+<td>Datos de prueba → uso interno.</td>
+</tr>
+</tbody>
+</table>
+<p class="source">ISACA · COBIT 2019 · pp. 202–203</p>
+</section>
+
+<section aria-labelledby="titulo-p11" id="p11">
+<h2 id="titulo-p11">Información para liberar y dar seguimiento</h2>
+<table>
+<thead>
+<tr>
+<th>Práctica</th>
+<th>Entradas publicadas</th>
+<th>Salidas y destinatarios</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>05</td>
+<td>—</td>
+<td>Aceptación y liberación aprobadas → BAI01.04. Evaluación → BAI01.06. Registro de resultados → interno.</td>
+</tr>
+<tr>
+<td>06</td>
+<td>—</td>
+<td>Plan de liberaciones → BAI10.01. Registro de liberaciones → interno.</td>
+</tr>
+<tr>
+<td>07</td>
+<td>APO11.02: calidad y opinión del cliente. BAI05.05: mediciones de éxito.</td>
+<td>Plan de soporte adicional → APO08.04, APO08.05 y DSS02.04.</td>
+</tr>
+<tr>
+<td>08</td>
+<td>APO11.03: seguimiento de calidad y causas de fallos. APO11.04: revisiones y auditorías. BAI05.05: resultados de éxito.</td>
+<td>Informe posterior y plan correctivo → BAI01.09 y BAI11.09.</td>
+</tr>
+</tbody>
+</table>
+<p class="source">ISACA · COBIT 2019 · pp. 203</p>
+</section>
+
+<section aria-labelledby="titulo-p12" id="p12">
+<h2 id="titulo-p12">Una política orienta los procedimientos</h2>
+<p class="lead-question">Política de gestión de cambios de TI</p>
+<p>Define cómo gestionar los cambios sobre los activos afectados y minimizar su riesgo e impacto en las partes interesadas.</p>
+<div class="split">
+<div>
+<h3>Antes del cambio</h3>
+<p>Comunicar a los grupos afectados, acordar pruebas y aprobaciones, preparar copias y ensayar la recuperación.</p>
+</div>
+<div>
+<h3>Durante y después</h3>
+<p>Controlar distribución y versiones, documentar incidencias, reforzar soporte y revisar el resultado.</p>
+</div>
+</div>
+<p class="source">ISACA · COBIT 2019 · pp. 197–204</p>
+</section>
+
+<section aria-labelledby="titulo-p13" id="p13">
+<h2 id="titulo-p13">Caso hipotético · Nuevo cobro de parqueadero</h2>
+<p>Un parqueadero cambia su aplicación de cobro. Hay vehículos que entraron con el sistema anterior y saldrán después del cambio.</p>
+<div class="math-grid">
+<div>
+<h3>01–02 · Preparar</h3>
+<p>Acordar el corte con el administrador. Respaldar y conciliar placas, horas de ingreso y mensualidades activas.</p>
+</div>
+<div>
+<h3>03–05 · Aceptar</h3>
+<p>Probar en un entorno aislado. Un cajero y un evaluador independiente verifican cobros a los 359, 360 y 361 minutos.</p>
+</div>
+<div>
+<h3>06–07 · Operar</h3>
+<p>Comparar los cobros de ambos sistemas sin facturar dos veces. Liberar tras la aceptación y reforzar el primer turno.</p>
+</div>
+<div>
+<h3>08 · Revisar</h3>
+<p>Contrastar cobros, tiempos de atención e incidencias. Asignar y verificar las correcciones pendientes.</p>
+</div>
+</div>
+<p class="source">Caso elaborado para la exposición</p>
+</section>
+
+<section aria-labelledby="titulo-p14" id="p14">
+<h2 id="titulo-p14">La decisión de liberar depende de la evidencia</h2>
+<table>
+<thead>
+<tr>
+<th>Evidencia del ensayo</th>
+<th>Resultado hipotético</th>
+<th>Decisión</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Conciliación de estancias abiertas</td>
+<td>120 de 120 coinciden en placa y hora.</td>
+<td>Aceptar la conversión ensayada.</td>
+</tr>
+<tr>
+<td>Cobro al minuto 360</td>
+<td>Se aplica tarifa plena un minuto antes.</td>
+<td>Aplazar la liberación. Corregir y repetir las tres pruebas de frontera.</td>
+</tr>
+<tr>
+<td>Segundo ensayo y primer turno</td>
+<td>Tres importes correctos. El negocio firma; el primer turno registra cero cobros duplicados.</td>
+<td>Liberar, mantener el soporte acordado y verificar la estabilidad al cierre.</td>
+</tr>
+</tbody>
+</table>
+<p class="source">Caso elaborado para la exposición</p>
+</section>
+
+<section aria-labelledby="titulo-p15" id="p15">
+<h2 id="titulo-p15">BAI07 visto desde ITIL 4</h2>
+<table>
+<thead>
+<tr>
+<th>Práctica ITIL 4</th>
+<th>Correspondencia funcional con BAI07</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Service Validation and Testing</td>
+<td>03–05 · Definir criterios y obtener evidencia de que el servicio satisface los requisitos acordados.</td>
+</tr>
+<tr>
+<td>Release Management</td>
+<td>01 y 06 · Coordinar cuándo y cómo estarán disponibles para uso las funcionalidades nuevas o modificadas.</td>
+</tr>
+<tr>
+<td>Deployment Management</td>
+<td>02 y 06 · Trasladar componentes a los entornos previstos y controlar el despliegue.</td>
+</tr>
+<tr>
+<td>Change Enablement</td>
+<td>Interfaz con BAI06 · Evaluar riesgos, autorizar cambios y gestionar su calendario. BAI07 utiliza esa autorización para preparar la transición.</td>
+</tr>
+</tbody>
+</table>
+<p class="source">ISACA, pp. 197–201 · PeopleCert, ITIL 4</p>
+</section>
+
+<section aria-labelledby="titulo-p16" id="p16" class="references">
+<h2 id="titulo-p16">Referencias</h2>
+<p class="slide-subtitle">COBIT 2019 e ITIL 4</p>
+<ol class="reference-list">
+<li>
+<span class="reference-publisher">ISACA</span>
+<p><cite>Marco de referencia COBIT® 2019: Objetivos de gobierno y gestión.</cite> Edición en español, pp. 197–204.</p>
+</li>
+<li>
+<span class="reference-publisher">PeopleCert · ITIL 4</span>
+<p><cite><a href="https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-4-practitioner-release-management-3798">ITIL 4 Practitioner: Release Management</a></cite>.</p>
+</li>
+<li>
+<span class="reference-publisher">PeopleCert · ITIL 4</span>
+<p><cite><a href="https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-4-practitioner-deployment-management-3796">ITIL 4 Practitioner: Deployment Management</a></cite>.</p>
+</li>
+<li>
+<span class="reference-publisher">PeopleCert · ITIL 4</span>
+<p><cite><a href="https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-4-specialist-plan-implement-and-control-3804">ITIL 4 Specialist: Plan, Implement and Control</a></cite>.</p>
+</li>
+</ol>
+</section>
+</div>
+</main>
+<script src="https://cdn.jsdelivr.net/npm/reveal.js@5.2.1/dist/reveal.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/reveal.js@5.2.1/plugin/math/math.js"></script>
+<script src="js/presentation.js"></script>
+</body>
+</html>
