@@ -219,3 +219,12 @@ body { background: var(--deck-paper); }
 .reveal .reference-list cite { font-style: italic; }
 .reveal .reference-list a { text-decoration: underline; text-decoration-color: var(--deck-line); text-underline-offset: 4px; }
 
+/* Ajustes acotados para diapositivas s1–s10 (EDM05 y BAI06). */
+.reveal :is(#s1, #s2, #s3, #s4, #s5, #s6, #s7, #s8, #s9, #s10) .eyebrow { font-size: 18px; margin-bottom: 8px; }
+.reveal :is(#s3, #s4, #s7, #s8) .flow { align-items: stretch; }
+.reveal :is(#s3, #s4, #s7, #s8) .flow-arrow { align-self: center; }
+.reveal :is(#s4, #s8) table { margin: 14px 0; }
+.reveal :is(#s4, #s8) table th, .reveal :is(#s4, #s8) table td { padding: 9px 14px; }
+.reveal :is(#s4, #s8) .flow { margin: 14px 0 0; }
+
+
