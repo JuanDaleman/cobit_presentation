@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>BAI07 · Aceptación y transición de los cambios de TI</title>
-  <meta name="description" content="Objetivo BAI07 de COBIT 2019, caso de aplicación y comparación con ITIL 4.">
+  <title>Objetivos COBIT 2019 · EDM05, BAI06, BAI07 y BAI10</title>
+  <meta name="description" content="Objetivos COBIT 2019, incluido BAI10: gestión de la configuración, prácticas, aplicación y relación con ITIL 4.">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@5.2.1/dist/reset.css">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@5.2.1/dist/reveal.css">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@5.2.1/dist/theme/white.css">
@@ -12,7 +12,7 @@
 </head>
 <body>
 <noscript>Activa JavaScript para navegar por esta presentación.</noscript>
-<main class="reveal" aria-label="BAI07 · Aceptación y transición de los cambios de TI">
+<main class="reveal" aria-label="Objetivos COBIT 2019 · EDM05, BAI06, BAI07 y BAI10">
 <div class="slides">
 <section aria-labelledby="titulo-p1" id="p1" class="cover">
 <h1 id="titulo-p1">Objetivos COBIT 2019</h1>
@@ -798,13 +798,140 @@
 <p class="source">Comparación funcional propia · ISACA, pp. 197, 200 y 202–203 · PeopleCert, ITIL 4.</p>
 </section>
 
-<section aria-labelledby="titulo-p16" id="p16" class="references">
-<h2 id="titulo-p16">Referencias</h2>
+<section aria-labelledby="titulo-p17" id="p17">
+<p class="eyebrow">OBJETIVO 10 · CONSTRUIR, ADQUIRIR E IMPLEMENTAR · PUNTOS 1–2</p>
+<h2 id="titulo-p17">BAI10 · Fundamentos de la gestión de configuración</h2>
+<div class="split">
+<div><h3>1. Descripción</h3><p>Define y mantiene las descripciones y relaciones entre los recursos y capacidades clave para prestar servicios habilitados por I&amp;T. Recopila información, establece líneas de referencia y mantiene el repositorio de configuración.</p></div>
+<div><h3>2. Propósito</h3><p>Proporcionar información suficiente sobre los activos del servicio para gestionarlo eficazmente, evaluar el impacto de los cambios y atender incidentes.</p></div>
+</div>
+<p class="callout">El objeto gestionado es la configuración de los servicios: sus elementos, atributos, dependencias y estado aprobado.</p>
+<p class="source">ISACA · COBIT 2019 · p. 215</p>
+</section>
+
+<section aria-labelledby="titulo-p18" id="p18">
+<p class="eyebrow">BAI10 · CASCADA DE METAS · PUNTOS 3–4</p>
+<h2 id="titulo-p18">Metas y métricas modelo asociadas</h2>
+<table class="bai10-goals">
+<thead><tr><th>3. Meta COBIT</th><th>Métricas modelo</th></tr></thead>
+<tbody>
+<tr><td><strong>EG02 · Gestión del riesgo de negocio</strong></td><td>Porcentaje de objetivos y servicios críticos cubiertos por evaluaciones de riesgo; proporción de incidentes significativos no previstos frente al total; frecuencia de actualización del perfil de riesgo.</td></tr>
+<tr><td><strong>EG06 · Continuidad y disponibilidad del servicio</strong></td><td>Número de interrupciones que causan incidentes significativos; costo empresarial de incidentes; horas de negocio perdidas por interrupciones no planificadas; porcentaje de quejas frente a las metas acordadas de disponibilidad.</td></tr>
+<tr><td><strong>AG07 · Seguridad de información, infraestructura y aplicaciones, y privacidad</strong></td><td>Número de incidentes de confidencialidad, disponibilidad e integridad que causan pérdidas financieras, interrupción del negocio o descrédito público.</td></tr>
+</tbody></table>
+<p class="source">ISACA · COBIT 2019 · p. 215</p>
+</section>
+
+<section aria-labelledby="titulo-p19" id="p19">
+<p class="eyebrow">BAI10 · PROCESO Y MEDICIÓN · PUNTO 5</p>
+<h2 id="titulo-p19">BAI10.01–.02 · Modelar y establecer referencias</h2>
+<div class="split">
+<div><h3>BAI10.01 · Modelo de configuración</h3><ol><li>Acordar alcance y nivel de detalle de los servicios, activos e infraestructura incluidos.</li><li>Establecer el modelo lógico con tipos de CI, atributos, tipos de relaciones, atributos de relación y códigos de estado.</li></ol><p><strong>Métricas:</strong> número de partes interesadas que aprueban el modelo; porcentaje de precisión de las relaciones entre CI.</p></div>
+<div><h3>BAI10.02 · Repositorio y línea de referencia</h3><ol><li>Identificar y clasificar los CI; completar el repositorio.</li><li>Crear, revisar y acordar formalmente líneas de referencia para servicios, aplicaciones o infraestructura.</li></ol><p><strong>Métricas:</strong> número de CI registrados; porcentaje de precisión de las líneas de referencia.</p></div>
+</div>
+<p class="source">ISACA · COBIT 2019 · pp. 215–216</p>
+</section>
+
+<section aria-labelledby="titulo-p20" id="p20">
+<p class="eyebrow">BAI10 · PROCESO Y MEDICIÓN · PUNTO 5</p>
+<h2 id="titulo-p20">BAI10.03–.04 · Controlar y reportar los cambios</h2>
+<div class="split">
+<div><h3>BAI10.03 · Mantener y controlar CI</h3><ol><li>Identificar periódicamente todos los cambios de CI.</li><li>Revisar cambios propuestos contra la línea de referencia para comprobar integridad y precisión.</li><li>Actualizar los detalles de los cambios aprobados.</li><li>Crear y aprobar formalmente cambios a la línea de referencia cuando sea necesario.</li></ol><p><strong>Métricas:</strong> frecuencia de actualización; porcentaje de precisión y completitud del repositorio.</p></div>
+<div><h3>BAI10.04 · Generar informes de estado</h3><ol><li>Identificar cambios de estado y reportarlos frente a la línea de referencia.</li><li>Conciliar cambios con solicitudes aprobadas e informar cambios no autorizados.</li><li>Definir contenido, frecuencia y medio de reporte según las partes interesadas.</li></ol><p><strong>Métricas:</strong> número de cambios no autorizados; porcentaje de precisión de los estados de CI frente a la línea de referencia.</p></div>
+</div>
+<p class="source">ISACA · COBIT 2019 · pp. 216–217</p>
+</section>
+
+<section aria-labelledby="titulo-p21" id="p21">
+<p class="eyebrow">BAI10 · PROCESO Y MEDICIÓN · PUNTO 5</p>
+<h2 id="titulo-p21">BAI10.05 · Verificar la integridad del repositorio</h2>
+<div class="split">
+<div><h3>Actividades</h3><ol><li>Comparar CI activos con el repositorio usando herramientas de descubrimiento cuando sea necesario.</li><li>Revisar desviaciones, aprobar correcciones y retirar activos no autorizados.</li><li>Confirmar que existen los CI físicos registrados e informar diferencias a la dirección.</li><li>Definir y revisar una meta de completitud según las necesidades del negocio.</li><li>Comparar precisión y completitud con la meta y corregir la calidad de los datos.</li></ol></div>
+<div><h3>Métricas modelo y resultados</h3><p>Número de desviaciones entre repositorio y configuración real.</p><p>Número de discrepancias por información de configuración incompleta o faltante.</p><p>Resultados de verificación física y revisiones de completitud; desviaciones de licencias.</p></div>
+</div>
+<p class="source">ISACA · COBIT 2019 · pp. 216–218</p>
+</section>
+
+<section aria-labelledby="titulo-p22" id="p22">
+<p class="eyebrow">BAI10 · ROLES Y RESPONSABILIDADES · PUNTO 6</p>
+<h2 id="titulo-p22">Matriz RACI de BAI10</h2>
+<table class="bai10-raci">
+<thead><tr><th>Práctica clave</th><th>CIO</th><th>CTO</th><th>Arquitectura</th><th>Desarrollo</th><th>Operaciones TI</th><th>Administración TI</th><th>Gestor servicios</th><th>Seguridad info.</th></tr></thead>
+<tbody>
+<tr><td>BAI10.01 · Modelo</td><td></td><td>A</td><td></td><td></td><td>R</td><td>R</td><td>R</td><td></td></tr>
+<tr><td>BAI10.02 · Repositorio y línea base</td><td></td><td>A</td><td></td><td>R</td><td>R</td><td>R</td><td>R</td><td>R</td></tr>
+<tr><td>BAI10.03 · Control de CI</td><td>A</td><td>R</td><td></td><td>R</td><td>R</td><td>R</td><td></td><td></td></tr>
+<tr><td>BAI10.04 · Informes de estado</td><td></td><td>A</td><td></td><td></td><td>R</td><td>R</td><td></td><td></td></tr>
+<tr><td>BAI10.05 · Integridad</td><td></td><td>A</td><td>R</td><td>R</td><td>R</td><td></td><td>R</td><td></td></tr>
+</tbody></table>
+<p class="caption">R: responsable de ejecutar · A: responsable último y quien rinde cuentas. La matriz publicada para BAI10 registra R y A; no asigna C/I a estas prácticas. CIO: director de TI · CTO: director de tecnología. Celdas vacías: sin asignación en la matriz.</p>
+<p class="source">ISACA · COBIT 2019 · p. 217</p>
+</section>
+
+<section aria-labelledby="titulo-p23" id="p23">
+<p class="eyebrow">BAI10 · FLUJOS Y ELEMENTOS DE INFORMACIÓN · PUNTO 7</p>
+<h2 id="titulo-p23">Entradas y salidas conectan BAI10</h2>
+<table class="bai10-flows">
+<thead><tr><th>Práctica</th><th>Entradas publicadas</th><th>Salidas y destinatarios</th></tr></thead>
+<tbody>
+<tr><td>BAI10.01</td><td>BAI07.06 · Plan de liberaciones</td><td>Modelo lógico y alcance del modelo · uso interno</td></tr>
+<tr><td>BAI10.02</td><td>BAI09.05 · Registro de licencias de software</td><td>Línea de referencia · BAI03.11/.12<br>Repositorio · BAI09.01 y DSS02.01</td></tr>
+<tr><td>BAI10.03</td><td>BAI06.03 · Estado de solicitudes de cambio<br>BAI09.01/.03 · Inventario y retiros autorizados</td><td>Cambios aprobados a la línea base · BAI03.11<br>Repositorio actualizado con CI · DSS02.01</td></tr>
+<tr><td>BAI10.04</td><td>BAI09.01 · Resultados del inventario físico</td><td>Informes de estado de configuración · BAI03.11 y DSS02.01</td></tr>
+<tr><td>BAI10.05</td><td>Revisiones de completitud y verificación física</td><td>Resultados internos de revisión; desviaciones de licencias · MEA03.03</td></tr>
+</tbody></table>
+<p class="source">ISACA · COBIT 2019 · pp. 218–219</p>
+</section>
+
+<section aria-labelledby="titulo-p24" id="p24">
+<p class="eyebrow">BAI10 · POLÍTICAS Y PROCEDIMIENTOS · PUNTO 8</p>
+<h2 id="titulo-p24">Una política guía el control de configuración</h2>
+<p class="slide-subtitle">Política de gestión de configuración</p>
+<p>Establece un repositorio integral con los componentes tecnológicos, sus definiciones y dependencias. Coordina a los grupos para que los cambios causen la menor interrupción posible y evita conflictos o trabajo duplicado.</p>
+<h3>Procedimiento operativo</h3>
+<div class="flow">
+<div class="flow-node">Definir alcance<br><small>Tipos de CI, atributos y relaciones</small></div><span class="flow-arrow">→</span>
+<div class="flow-node">Registrar<br><small>Clasificar CI y aprobar líneas base</small></div><span class="flow-arrow">→</span>
+<div class="flow-node">Controlar cambios<br><small>Conciliar autorizaciones y actualizar</small></div><span class="flow-arrow">→</span>
+<div class="flow-node">Verificar<br><small>Reportar estado y revisar integridad</small></div>
+</div>
+<p class="source">ISACA · COBIT 2019 · p. 218</p>
+</section>
+
+<section aria-labelledby="titulo-p25" id="p25">
+<p class="eyebrow">BAI10 · APLICACIÓN PRÁCTICA · PUNTO 9</p>
+<h2 id="titulo-p25">Ejemplo · Actualización del servicio de pagos</h2>
+<p>Una entidad actualiza el servidor que procesa pagos. El servicio depende de una base de datos, una versión de sistema operativo y reglas de firewall.</p>
+<div class="math-grid">
+<div><h3>Modelo y repositorio</h3><p>El modelo vincula el servicio con el servidor, la base de datos y las reglas de red. El repositorio registra versiones, estados y relaciones aprobadas.</p></div>
+<div><h3>Cambio controlado</h3><p>El equipo compara la actualización con la línea base, tramita la autorización y actualiza los CI y la referencia aprobada.</p></div>
+<div><h3>Informe de estado</h3><p>El informe identifica la versión instalada y la enlaza con la solicitud de cambio autorizada.</p></div>
+<div><h3>Verificación</h3><p>Una revisión contrasta el servidor en producción con el repositorio y documenta cualquier desviación para corregirla.</p></div>
+</div>
+<p class="source">Caso hipotético elaborado para la exposición a partir de COBIT 2019 · pp. 215–218</p>
+</section>
+
+<section aria-labelledby="titulo-p26" id="p26">
+<p class="eyebrow">BAI10 · ALINEAMIENTO DE MARCOS · PUNTO 10</p>
+<h2 id="titulo-p26">BAI10 y Service Configuration Management</h2>
+<table class="bai10-itil">
+<thead><tr><th>Aspecto</th><th>COBIT 2019 · BAI10</th><th>ITIL 4 · Service Configuration Management</th></tr></thead>
+<tbody>
+<tr><td>Propósito</td><td>Dar información sobre activos para gestionar servicios, valorar cambios y atender incidentes.</td><td>Procurar información precisa y confiable sobre servicios y CI cuando y donde se necesite.</td></tr>
+<tr><td>Método</td><td>Objetivo de gestión con modelo, repositorio, líneas base, reportes y revisión de integridad.</td><td>Práctica que administra información de configuración y la integra en flujos de valor del servicio.</td></tr>
+<tr><td>Medición y roles</td><td>Relaciona EG02, EG06 y AG07; incluye métricas modelo y matriz RACI.</td><td>Define factores de éxito, métricas, actividades y roles, adaptables al contexto de la organización.</td></tr>
+</tbody></table>
+<p class="callout">La correspondencia es funcional: ambos marcos gestionan información confiable de servicios y CI, con estructuras de gobierno distintas.</p>
+<p class="source">ISACA · COBIT 2019 · pp. 215–218 · PeopleCert · ITIL 4 Practitioner: Service Configuration Management</p>
+</section>
+
+<section aria-labelledby="titulo-p27" id="p27" class="references">
+<h2 id="titulo-p27">Referencias</h2>
 <p class="slide-subtitle">COBIT 2019 e ITIL 4</p>
 <ol class="reference-list">
 <li>
 <span class="reference-publisher">ISACA</span>
-<p><cite>Marco de referencia COBIT® 2019: Objetivos de gobierno y gestión.</cite> Edición en español, pp. 197–204.</p>
+<p><cite>Marco de referencia COBIT® 2019: Objetivos de gobierno y gestión.</cite> Edición en español, pp. 197–204 y 215–219.</p>
 </li>
 <li>
 <span class="reference-publisher">PeopleCert · ITIL 4</span>
@@ -817,6 +944,10 @@
 <li>
 <span class="reference-publisher">PeopleCert · ITIL 4</span>
 <p><cite><a href="https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-4-specialist-plan-implement-and-control-3804">ITIL 4 Specialist: Plan, Implement and Control</a></cite>.</p>
+</li>
+<li>
+<span class="reference-publisher">PeopleCert · ITIL 4</span>
+<p><cite><a href="https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-4-practitioner-service-configuration-management-3800">ITIL 4 Practitioner: Service Configuration Management</a></cite>.</p>
 </li>
 </ol>
 </section>
